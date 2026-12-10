@@ -36,7 +36,7 @@
   .hero h1 { font-size: 82px; }
   .og-line { margin-top: 26px; font-size: 27px; font-weight: 300; color: var(--text-2); }
 
-  /* ?touch=1: just the mark on the blue tile, square (phones round the corners themselves) */
+  /* ?touch=1: just the mark on the black tile, square (phones round the corners themselves) */
   .touch, .touch body { width: 180px; height: 180px; }
   .touch body::before, .touch .hero { display: none; }
   .touch-mark { display: none; }
@@ -76,11 +76,10 @@
 
 <!-- the favicon without its rounded corners, with more room around the mark -->
 <svg class="touch-mark" viewBox="0 0 32 32">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1552e8"/><stop offset="1" stop-color="#2a7bff"/></linearGradient></defs>
-  <rect width="32" height="32" fill="url(#g)"/>
-  <g transform="translate(16 16) scale(0.6) translate(-16 -16.5)" fill="#fff">
+  <rect width="32" height="32" fill="#07080b"/>
+  <g transform="translate(16 16) scale(0.64) translate(-16 -16.5)" fill="#f5f6f8">
     <path d="M17 3v17h11z"/>
-    <path d="M14 9v11H6z" fill-opacity="0.72"/>
+    <path d="M14 9v11H6z" fill="#3b9dff"/>
     <path d="M3 23h26l-3.2 5.1a2 2 0 0 1-1.7.9H7.9a2 2 0 0 1-1.7-.9z"/>
   </g>
 </svg>
