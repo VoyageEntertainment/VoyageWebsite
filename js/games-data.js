@@ -48,7 +48,7 @@ const GAMES = [
     cover: 'img/games/steal-a-mob-cover.webp',
     color: '#5b6cf0', deep: '#5362e6',
     url: 'https://www.roblox.com/games/95275361430060/Steal-a-Mob',
-    fallback: { plays: '2.4M', rating: '95%', favorites: '182.6K' }
+    fallback: { plays: '2.4M', rating: '95%', favorites: '182.7K' }
   },
   {
     placeId:    '119749960243257',
@@ -60,7 +60,7 @@ const GAMES = [
     cover: 'img/games/brainrot-balloon-cover.webp',
     color: '#a98bff', deep: '#7d5ccc',
     url: 'https://www.roblox.com/games/119749960243257/Brainrot-Balloon',
-    fallback: { plays: '2.1M', rating: '95%', favorites: '220.9K' }
+    fallback: { plays: '2.1M', rating: '95%', favorites: '220.8K' }
   },
   {
     placeId:    '103134341448025',
@@ -72,7 +72,7 @@ const GAMES = [
     cover: 'img/games/grow-trees-cover.webp',
     color: '#5cc45e', deep: '#08851b',
     url: 'https://www.roblox.com/games/103134341448025/Grow-Trees-For-Brainrots',
-    fallback: { plays: '948.7K', rating: '96%', favorites: '103.1K' }
+    fallback: { plays: '950K', rating: '97%', favorites: '103.1K' }
   },
   {
     placeId:    '81776530583332',
@@ -84,7 +84,7 @@ const GAMES = [
     cover: 'img/games/dont-move-for-brainrots-cover.webp',
     color: '#e8b531', deep: '#926e02',
     url: 'https://www.roblox.com/games/81776530583332/Dont-Move-For-Brainrots',
-    fallback: { plays: '117.7K', rating: '65%', favorites: '17.6K' }
+    fallback: { plays: '117.8K', rating: '65%', favorites: '17.6K' }
   },
   {
     placeId:    '131666238350869',
@@ -120,7 +120,7 @@ const GAMES = [
     cover: 'img/games/catch-steal-an-egg-cover.webp',
     color: '#b45cf0', deep: '#a53bed',
     url: 'https://www.roblox.com/games/103662429307630/Catch-Steal-an-Egg',
-    fallback: { plays: '68.3K', rating: '81%', favorites: '1.6K' }
+    fallback: { plays: '69.1K', rating: '81%', favorites: '1.6K' }
   },
   {
     placeId:    '91202194985505',
@@ -132,7 +132,7 @@ const GAMES = [
     cover: 'img/games/push-animals-for-eggs-cover.webp',
     color: '#2ec4b6', deep: '#1e8178',
     url: 'https://www.roblox.com/games/91202194985505/Push-Animals-For-Eggs',
-    fallback: { plays: '39K', rating: '94%', favorites: '649' }
+    fallback: { plays: '39.5K', rating: '94%', favorites: '655' }
   },
   {
     placeId:    '80047097677723',
@@ -144,7 +144,7 @@ const GAMES = [
     cover: 'img/games/kick-a-pet-cover.webp',
     color: '#38c6f4', deep: '#097da2',
     url: 'https://www.roblox.com/games/80047097677723/Kick-a-Pet',
-    fallback: { plays: '36.6K', rating: '86%', favorites: '446' }
+    fallback: { plays: '36.9K', rating: '86%', favorites: '448' }
   },
   {
     placeId:    '87910146561305',
@@ -156,7 +156,7 @@ const GAMES = [
     cover: 'img/games/eat-jelly-for-eggs-cover.webp',
     color: '#8bd346', deep: '#4e801e',
     url: 'https://www.roblox.com/games/87910146561305/Eat-Jelly-For-Eggs',
-    fallback: { plays: '30.5K', rating: '72%', favorites: '71' }
+    fallback: { plays: '149.6K', rating: '79%', favorites: '320' }
   },
   {
     placeId:    '111063930640316',
@@ -168,7 +168,7 @@ const GAMES = [
     cover: 'img/games/pogo-escape-cover.webp',
     color: '#f2506a', deep: '#e51133',
     url: 'https://www.roblox.com/games/111063930640316/1-Pogo-Escape',
-    fallback: { plays: '30.3K', rating: '57%', favorites: '85' }
+    fallback: { plays: '35.4K', rating: '56%', favorites: '100' }
   },
   {
     placeId:    '91109668570907',
@@ -180,7 +180,19 @@ const GAMES = [
     cover: 'img/games/empty-a-vault-cover.webp',
     color: '#f4c430', deep: '#906f08',
     url: 'https://www.roblox.com/games/91109668570907/Empty-A-Vault',
-    fallback: { plays: '28.9K', rating: '59%', favorites: '228' }
+    fallback: { plays: '41K', rating: '47%', favorites: '439' }
+  },
+  {
+    placeId:    '118444069304070',
+    universeId: '10780191915',
+    title: 'Mud Fishing',
+    genre: 'Simulator',
+    description: 'Pour soda into the mud, pull out rare fish and fill your aquarium. Over 100 fish across ten zones.',
+    image: 'img/games/mud-fishing.webp',
+    cover: 'img/games/mud-fishing-cover.webp',
+    color: '#b06736', deep: '#a86234',
+    url: 'https://www.roblox.com/games/118444069304070/Mud-Fishing',
+    fallback: { plays: '13.4K', rating: '82%', favorites: '44' }
   }
 ];
 
